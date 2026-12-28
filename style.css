@@ -401,7 +401,7 @@ p { margin: 0; }
 
 .footer-inner img { height: 32px; width: auto; }
 .footer-legal p + p { margin-top: 6px; }
-.footer-links { display: flex; gap: 24px; align-items: flex-start; }
+.footer-links { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: flex-start; }
 .footer-links a { color: var(--white); }
 
 /* Simple text pages (privacy, 404) */
